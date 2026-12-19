@@ -1,2 +1,1 @@
-# reimondmu.github.io
-Basically my website ._.
+View my projects and stuff, I dunno
