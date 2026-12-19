@@ -1,7 +1,6 @@
 layout: page
 title: "Pat the Teto: Restuffed"
 permalink: /ptt-restuffed
-
 ## Pat the Teto: Restuffed
 A remake and continuation of woahglaceon's Pat the Teto game.
 
